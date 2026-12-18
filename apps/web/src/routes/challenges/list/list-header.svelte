@@ -160,7 +160,7 @@
     box-shadow: var(--bevel-inset);
 
     &:focus-within {
-      border-color: color-mix(in srgb, var(--arcade-lavender) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 65%, transparent);
       box-shadow: var(--bevel-inset), var(--focus-ring-glow);
     }
 
@@ -224,7 +224,7 @@
     &[data-active] {
       color: var(--accent);
       background: var(--accent-soft);
-      border-color: color-mix(in srgb, var(--arcade-lavender) 36.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 36%, transparent);
       box-shadow:
         inset 0 1px 0 var(--highlight),
         0 0 14px -5px var(--accent-glow);

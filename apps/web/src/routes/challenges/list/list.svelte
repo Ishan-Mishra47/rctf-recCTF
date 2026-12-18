@@ -493,7 +493,7 @@
         challenge={focusedChallenge}
         isSolved={focusedChallenge ? solvedIds.has(focusedChallenge.id) : false}
         bloodTier={focusedChallenge ? bloodTierOf(focusedChallenge.id) : null}
-        onOpen={onOpen}
+        {onOpen}
       />
     </info-rail>
   </library-workspace>
@@ -568,7 +568,10 @@
     min-block-size: 0;
 
     @media (width >= 48rem) {
-      grid-template-columns: minmax(11rem, 0.72fr) minmax(0, 1.45fr) minmax(15rem, 0.95fr);
+      grid-template-columns: minmax(11rem, 0.72fr) minmax(0, 1.45fr) minmax(
+          15rem,
+          0.95fr
+        );
       gap: 0.9rem;
     }
 
@@ -696,7 +699,6 @@
     margin: 0;
     padding: 0;
     list-style: none;
-
   }
 
   info-rail {

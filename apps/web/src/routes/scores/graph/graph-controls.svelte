@@ -84,7 +84,7 @@
     &[data-active] {
       color: var(--accent);
       background: var(--accent-soft);
-      border-color: color-mix(in srgb, var(--arcade-lavender) 40.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 40%, transparent);
     }
   }
 </style>

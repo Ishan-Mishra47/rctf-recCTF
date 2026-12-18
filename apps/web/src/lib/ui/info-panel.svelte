@@ -56,7 +56,7 @@
         {:else if isSolved}
           <info-status data-status="solved">
             <IconCheck aria-hidden="true" />
-          <span>SOLVED</span>
+            <span>SOLVED</span>
           </info-status>
         {:else}
           <info-status data-status="ready">READY</info-status>
@@ -64,7 +64,9 @@
       </info-head>
 
       <info-cover-frame>
-        <cover-signal aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></cover-signal>
+        <cover-signal aria-hidden="true"
+          ><i></i><i></i><i></i><i></i><i></i><i></i><i></i></cover-signal
+        >
         <cover-badge>
           <cfg.icon aria-hidden="true" />
           <span>{cfg.name}</span>
@@ -156,7 +158,7 @@
       position: relative;
       padding: 1.15rem;
       border-color: var(--hue-edge, var(--border-subtle));
-      border-radius: .7rem;
+      border-radius: 0.7rem;
       box-shadow:
         var(--bevel-panel),
         0 18px 40px -18px var(--hue-glow, var(--accent-glow));
@@ -169,9 +171,9 @@
   info-panel-wrap :global(ui-panel)::after {
     content: '';
     position: absolute;
-    inset: .32rem;
+    inset: 0.32rem;
     border: 1px solid color-mix(in srgb, var(--cabinet-edge) 66%, transparent);
-    border-radius: .58rem;
+    border-radius: 0.58rem;
     pointer-events: none;
   }
 
@@ -180,8 +182,9 @@
     align-items: center;
     justify-content: space-between;
     gap: 1rem;
-    padding: .65rem .8rem .1rem;
-    border-block-start: 1px solid color-mix(in srgb, var(--hue-fg) 18%, transparent);
+    padding: 0.65rem 0.8rem 0.1rem;
+    border-block-start: 1px solid
+      color-mix(in srgb, var(--hue-fg) 18%, transparent);
   }
 
   preview-dpad {
@@ -189,9 +192,11 @@
     display: block;
     inline-size: 2rem;
     aspect-ratio: 1;
-    border-radius: .55rem;
+    border-radius: 0.55rem;
     background: var(--surface-inset);
-    box-shadow: inset 0 1px 2px rgb(55 60 50 / .12), 0 1px 0 rgb(255 255 255 / .8);
+    box-shadow:
+      inset 0 1px 2px rgb(55 60 50 / 0.12),
+      0 1px 0 rgb(255 255 255 / 0.8);
 
     &::before,
     &::after {
@@ -199,18 +204,24 @@
       position: absolute;
       inset: 50% auto auto 50%;
       background: var(--text-3);
-      border-radius: .15rem;
+      border-radius: 0.15rem;
       transform: translate(-50%, -50%);
     }
 
-    &::before { inline-size: .55rem; block-size: 1.55rem; }
-    &::after { inline-size: 1.55rem; block-size: .55rem; }
+    &::before {
+      inline-size: 0.55rem;
+      block-size: 1.55rem;
+    }
+    &::after {
+      inline-size: 1.55rem;
+      block-size: 0.55rem;
+    }
   }
 
   preview-dpad i {
     position: absolute;
     inset: 50% auto auto 50%;
-    inline-size: .28rem;
+    inline-size: 0.28rem;
     aspect-ratio: 1;
     border-radius: 50%;
     background: var(--surface-3);
@@ -219,24 +230,32 @@
 
   preview-speaker {
     display: flex;
-    gap: .25rem;
+    gap: 0.25rem;
 
-    i { inline-size: .25rem; aspect-ratio: 1; border-radius: 50%; background: var(--text-4); opacity: .65; }
+    i {
+      inline-size: 0.25rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--text-4);
+      opacity: 0.65;
+    }
   }
 
   preview-actions {
     display: flex;
-    gap: .4rem;
+    gap: 0.4rem;
     transform: rotate(-16deg);
 
     i {
       display: block;
-      inline-size: .9rem;
+      inline-size: 0.9rem;
       aspect-ratio: 1;
       border-radius: 50%;
       border: 1px solid color-mix(in srgb, var(--hue-fg) 32%, transparent);
       background: color-mix(in srgb, var(--hue-fill) 72%, var(--surface-4));
-      box-shadow: inset 0 1px 1px rgb(255 255 255 / .85), 0 1px 1px rgb(55 60 50 / .12);
+      box-shadow:
+        inset 0 1px 1px rgb(255 255 255 / 0.85),
+        0 1px 1px rgb(55 60 50 / 0.12);
     }
   }
 
@@ -286,17 +305,46 @@
     block-size: 13rem;
     overflow: hidden;
     border: 1px solid var(--hue-edge, var(--border-subtle));
-    border-radius: .55rem;
+    border-radius: 0.55rem;
     background:
-      radial-gradient(ellipse at 50% 55%, var(--hue-fill, var(--accent-soft)), transparent 70%),
-      linear-gradient(145deg, color-mix(in srgb, var(--hue-fill) 48%, var(--surface-1)), var(--surface-3));
-    box-shadow: inset 0 1px 0 var(--highlight), inset 0 1px 4px rgb(55 60 50 / .06);
+      radial-gradient(
+        ellipse at 50% 55%,
+        var(--hue-fill, var(--accent-soft)),
+        transparent 70%
+      ),
+      linear-gradient(
+        145deg,
+        color-mix(in srgb, var(--hue-fill) 48%, var(--surface-1)),
+        var(--surface-3)
+      );
+    box-shadow:
+      inset 0 1px 0 var(--highlight),
+      inset 0 1px 4px rgb(55 60 50 / 0.06);
   }
 
-  cover-signal { display: flex; align-items: end; gap: .5rem; inline-size: 40%; block-size: 4rem; padding: .5rem; border-block-end: 1px solid var(--hue-edge); }
-  cover-signal i { flex: 1; block-size: 28%; border-radius: 999px 999px .2rem .2rem; background: var(--hue-fg); opacity: .5; }
-  cover-signal i:nth-child(2n) { block-size: 58%; }
-  cover-signal i:nth-child(3n) { block-size: 86%; opacity: .72; }
+  cover-signal {
+    display: flex;
+    align-items: end;
+    gap: 0.5rem;
+    inline-size: 40%;
+    block-size: 4rem;
+    padding: 0.5rem;
+    border-block-end: 1px solid var(--hue-edge);
+  }
+  cover-signal i {
+    flex: 1;
+    block-size: 28%;
+    border-radius: 999px 999px 0.2rem 0.2rem;
+    background: var(--hue-fg);
+    opacity: 0.5;
+  }
+  cover-signal i:nth-child(2n) {
+    block-size: 58%;
+  }
+  cover-signal i:nth-child(3n) {
+    block-size: 86%;
+    opacity: 0.72;
+  }
 
   cover-badge {
     position: absolute;

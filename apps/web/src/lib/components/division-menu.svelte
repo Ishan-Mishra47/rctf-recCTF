@@ -54,7 +54,7 @@
     }
 
     &[data-state='open'] {
-      border-color: color-mix(in srgb, var(--arcade-lavender) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 65%, transparent);
       box-shadow: var(--bevel-inset), var(--focus-ring-glow);
     }
 

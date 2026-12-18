@@ -36,17 +36,19 @@
     padding: var(--space-s-m);
     background: var(--surface-gradient-1);
     border: 1px solid var(--cabinet-edge, var(--border-subtle));
-    border-radius: .58rem;
-    box-shadow: var(--bevel-panel), 0 0.6rem 1.6rem rgb(55 60 50 / 0.07);
+    border-radius: 0.58rem;
+    box-shadow:
+      var(--bevel-panel),
+      0 0.6rem 1.6rem rgb(55 60 50 / 0.07);
   }
 
   ui-card::after {
     content: '';
     position: absolute;
     z-index: -1;
-    inset: .3rem;
+    inset: 0.3rem;
     border: 1px solid color-mix(in srgb, var(--cabinet-edge) 58%, transparent);
-    border-radius: .46rem;
+    border-radius: 0.46rem;
     pointer-events: none;
   }
 
@@ -56,10 +58,14 @@
     inset-block-start: 1rem;
     inset-inline-end: 1rem;
     inline-size: 3.1rem;
-    block-size: .42rem;
+    block-size: 0.42rem;
     border-radius: 999px;
-    background: repeating-linear-gradient(90deg, color-mix(in srgb, var(--text-4) 48%, transparent) 0 1px, transparent 1px 4px);
-    opacity: .55;
+    background: repeating-linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--text-4) 48%, transparent) 0 1px,
+      transparent 1px 4px
+    );
+    opacity: 0.55;
     pointer-events: none;
   }
 

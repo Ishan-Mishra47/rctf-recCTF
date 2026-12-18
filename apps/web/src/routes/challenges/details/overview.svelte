@@ -146,7 +146,11 @@
         transform var(--motion-fast) var(--ease-press);
 
       &:hover {
-        border-color: color-mix(in srgb, var(--arcade-lavender) 34.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 34%,
+          transparent
+        );
         transform: translateY(-1px);
       }
 

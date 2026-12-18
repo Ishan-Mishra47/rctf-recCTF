@@ -101,14 +101,14 @@
 {/snippet}
 
 <scores-toolbar>
-    <search-slot>
-      <ScoresSearch
-        value={urlState.searchInput}
-        pending={searchPending}
-        oninput={value => urlState.setSearchInput(value)}
-        onclear={() => urlState.setSearchInput('')}
-      />
-    </search-slot>
+  <search-slot>
+    <ScoresSearch
+      value={urlState.searchInput}
+      pending={searchPending}
+      oninput={value => urlState.setSearchInput(value)}
+      onclear={() => urlState.setSearchInput('')}
+    />
+  </search-slot>
   <score-controls
     role="toolbar"
     aria-label="Scoreboard display controls"
@@ -139,8 +139,6 @@
       <IconUsersThree aria-hidden="true" />
       {data.entries.length.toLocaleString()} / {data.total.toLocaleString()}
     </team-count>
-
-
 
     <Tooltip label="Export screenshot">
       {#snippet children({ props })}
@@ -223,7 +221,11 @@
       &[data-active] {
         color: var(--accent);
         background: var(--accent-soft);
-        border-color: color-mix(in srgb, var(--arcade-lavender) 36.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 36%,
+          transparent
+        );
         box-shadow: inset 0 1px 0 var(--highlight);
       }
 

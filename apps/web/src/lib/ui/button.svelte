@@ -137,10 +137,10 @@
       color: var(--accent);
       background: linear-gradient(
         180deg,
-        color-mix(in srgb, var(--arcade-lavender) 22.0%, transparent) 0%,
-        color-mix(in srgb, var(--arcade-lavender) 13.0%, transparent) 100%
+        color-mix(in srgb, var(--arcade-lavender) 22%, transparent) 0%,
+        color-mix(in srgb, var(--arcade-lavender) 13%, transparent) 100%
       );
-      border-color: color-mix(in srgb, var(--arcade-lavender) 34.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 34%, transparent);
       box-shadow:
         inset 0 1px 0 rgb(238 242 255 / 0.22),
         inset 0 -1px 0 rgb(70 73 65 / 0.08),
@@ -151,10 +151,14 @@
         color: var(--text-1);
         background: linear-gradient(
           180deg,
-          color-mix(in srgb, var(--arcade-lavender) 28.0%, transparent) 0%,
-          color-mix(in srgb, var(--arcade-lavender) 17.0%, transparent) 100%
+          color-mix(in srgb, var(--arcade-lavender) 28%, transparent) 0%,
+          color-mix(in srgb, var(--arcade-lavender) 17%, transparent) 100%
         );
-        border-color: color-mix(in srgb, var(--arcade-lavender) 48.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 48%,
+          transparent
+        );
         box-shadow:
           inset 0 1px 0 rgb(238 242 255 / 0.28),
           inset 0 -1px 0 rgb(70 73 65 / 0.08),
@@ -172,10 +176,10 @@
       color: var(--error);
       background: linear-gradient(
         180deg,
-        color-mix(in srgb, var(--arcade-pink) 20.0%, transparent) 0%,
-        color-mix(in srgb, var(--arcade-pink) 11.0%, transparent) 100%
+        color-mix(in srgb, var(--arcade-pink) 20%, transparent) 0%,
+        color-mix(in srgb, var(--arcade-pink) 11%, transparent) 100%
       );
-      border-color: color-mix(in srgb, var(--arcade-pink) 32.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-pink) 32%, transparent);
       box-shadow:
         inset 0 1px 0 rgb(255 224 230 / 0.18),
         0 2px 0 rgb(70 73 65 / 0.12),
@@ -184,10 +188,10 @@
       &:hover {
         background: linear-gradient(
           180deg,
-          color-mix(in srgb, var(--arcade-pink) 27.0%, transparent) 0%,
-          color-mix(in srgb, var(--arcade-pink) 16.0%, transparent) 100%
+          color-mix(in srgb, var(--arcade-pink) 27%, transparent) 0%,
+          color-mix(in srgb, var(--arcade-pink) 16%, transparent) 100%
         );
-        border-color: color-mix(in srgb, var(--arcade-pink) 46.0%, transparent);
+        border-color: color-mix(in srgb, var(--arcade-pink) 46%, transparent);
       }
 
       &:active:not(:disabled, [aria-disabled='true']) {
@@ -215,7 +219,11 @@
           var(--surface-3) 0%,
           var(--surface-2) 100%
         );
-        border-color: color-mix(in srgb, var(--arcade-lavender) 26.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 26%,
+          transparent
+        );
       }
 
       &:active:not(:disabled, [aria-disabled='true']) {

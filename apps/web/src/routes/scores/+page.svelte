@@ -52,7 +52,9 @@
   <scores-page>
     <scores-app-head>
       <div>
-        <span class="ui-chrome-label">SCOREBOARD · {data.total.toLocaleString()} TEAMS</span>
+        <span class="ui-chrome-label"
+          >SCOREBOARD · {data.total.toLocaleString()} TEAMS</span
+        >
         <h1>Scoreboard</h1>
         <p>Follow team rankings and score progress throughout the event.</p>
       </div>
@@ -159,24 +161,49 @@
     margin: 0 auto 1rem;
     padding: clamp(1rem, 2.5vw, 1.75rem);
     background:
-      radial-gradient(ellipse at 90% 10%, color-mix(in srgb, var(--arcade-pink) 14%, transparent), transparent 44%),
+      radial-gradient(
+        ellipse at 90% 10%,
+        color-mix(in srgb, var(--arcade-pink) 14%, transparent),
+        transparent 44%
+      ),
       var(--surface-gradient-1);
     border: 1px solid var(--cabinet-edge);
-    border-radius: .62rem;
-    box-shadow: var(--bevel-panel), inset 0 1px 0 rgb(255 255 255 / .8), 0 .8rem 2rem rgb(55 60 50 / .08);
+    border-radius: 0.62rem;
+    box-shadow:
+      var(--bevel-panel),
+      inset 0 1px 0 rgb(255 255 255 / 0.8),
+      0 0.8rem 2rem rgb(55 60 50 / 0.08);
 
-    h1 { margin: .25rem 0; color: var(--text-1); font: 500 clamp(1.8rem, 4vw, 3rem) var(--font-display); }
-    p { margin: 0; color: var(--text-3); }
+    h1 {
+      margin: 0.25rem 0;
+      color: var(--text-1);
+      font: 500 clamp(1.8rem, 4vw, 3rem) var(--font-display);
+    }
+    p {
+      margin: 0;
+      color: var(--text-3);
+    }
   }
 
   :global(html[data-theme='dark']) scores-app-head {
     background:
-      radial-gradient(ellipse at 90% 10%, color-mix(in srgb, var(--arcade-pink) 8%, transparent), transparent 44%),
+      radial-gradient(
+        ellipse at 90% 10%,
+        color-mix(in srgb, var(--arcade-pink) 8%, transparent),
+        transparent 44%
+      ),
       var(--surface-gradient-1);
-    box-shadow: var(--bevel-panel), inset 0 1px 0 var(--highlight), 0 .8rem 2rem rgb(0 0 0 / .2);
+    box-shadow:
+      var(--bevel-panel),
+      inset 0 1px 0 var(--highlight),
+      0 0.8rem 2rem rgb(0 0 0 / 0.2);
   }
 
-  scores-event-name { color: var(--arcade-pink); font: 500 .85rem var(--font-mono); text-align: end; }
+  scores-event-name {
+    color: var(--arcade-pink);
+    font: 500 0.85rem var(--font-mono);
+    text-align: end;
+  }
 
   scores-container {
     display: flex;
@@ -231,7 +258,12 @@
   }
 
   @media (width < 40rem) {
-    scores-app-head { align-items: flex-start; flex-direction: column; }
-    scores-event-name { text-align: start; }
+    scores-app-head {
+      align-items: flex-start;
+      flex-direction: column;
+    }
+    scores-event-name {
+      text-align: start;
+    }
   }
 </style>

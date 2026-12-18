@@ -106,7 +106,7 @@
       --stat-soft: var(--foreground-gold-l1);
 
       background: var(--background-gold);
-      border-color: color-mix(in srgb, var(--arcade-amber) 25.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-amber) 25%, transparent);
     }
 
     &[data-place='silver'] {
@@ -115,7 +115,7 @@
       --stat-soft: var(--foreground-silver-l1);
 
       background: var(--background-silver);
-      border-color: color-mix(in srgb, var(--arcade-lavender) 25.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 25%, transparent);
     }
 
     &[data-place='bronze'] {
@@ -124,7 +124,7 @@
       --stat-soft: var(--foreground-bronze-l1);
 
       background: var(--background-bronze);
-      border-color: color-mix(in srgb, var(--arcade-amber) 25.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-amber) 25%, transparent);
     }
 
     @media (width < 64rem) {
@@ -180,7 +180,11 @@
     display: block;
     flex: 1;
     block-size: 2px;
-    background: linear-gradient(to right, transparent, color-mix(in srgb, var(--arcade-lavender) 22.0%, transparent));
+    background: linear-gradient(
+      to right,
+      transparent,
+      color-mix(in srgb, var(--arcade-lavender) 22%, transparent)
+    );
     border-radius: var(--radius-full);
   }
 </style>

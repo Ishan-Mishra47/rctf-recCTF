@@ -126,7 +126,7 @@
 
     &::before {
       background: var(--background-self-l0);
-      border: 1px solid color-mix(in srgb, var(--arcade-lime) 30.0%, transparent);
+      border: 1px solid color-mix(in srgb, var(--arcade-lime) 30%, transparent);
       box-shadow: var(--bevel-surface);
     }
 

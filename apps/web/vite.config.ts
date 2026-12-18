@@ -9,9 +9,7 @@ export default defineConfig({
   server: {
     port: 8080,
     strictPort: true,
-    allowedHosts: [
-      '.ngrok-free.app'
-    ],
+    allowedHosts: ['.ngrok-free.app'],
     proxy: {
       '/api': {
         target: DEV_API_URL,

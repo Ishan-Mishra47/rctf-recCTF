@@ -206,30 +206,37 @@
   }
 
   [data-skin='handheld'] [data-part='content'] {
-    padding: .55rem;
-    background: linear-gradient(145deg, var(--cabinet-case), var(--cabinet-dark));
-    border: 1px solid color-mix(in srgb, var(--cabinet-edge) 80%, var(--hue-edge, transparent));
-    border-radius: .78rem;
-    box-shadow: var(--bevel-panel), 0 1.5rem 4rem rgb(55 60 50 / .2);
+    padding: 0.55rem;
+    background: linear-gradient(
+      145deg,
+      var(--cabinet-case),
+      var(--cabinet-dark)
+    );
+    border: 1px solid
+      color-mix(in srgb, var(--cabinet-edge) 80%, var(--hue-edge, transparent));
+    border-radius: 0.78rem;
+    box-shadow:
+      var(--bevel-panel),
+      0 1.5rem 4rem rgb(55 60 50 / 0.2);
   }
 
   [data-skin='handheld'] [data-part='content'] > dialog-body {
     gap: 0;
-    padding: .45rem;
+    padding: 0.45rem;
     overflow: hidden;
-    border-radius: .58rem;
+    border-radius: 0.58rem;
     background: var(--surface-2);
   }
 
   @media (width < 40rem) {
     [data-skin='handheld'] [data-part='content'] {
-      padding: .35rem;
-      border-radius: .68rem .68rem 0 0;
+      padding: 0.35rem;
+      border-radius: 0.68rem 0.68rem 0 0;
     }
 
     [data-skin='handheld'] [data-part='content'] > dialog-body {
-      padding: .3rem;
-      border-radius: .5rem .5rem 0 0;
+      padding: 0.3rem;
+      border-radius: 0.5rem 0.5rem 0 0;
     }
   }
 

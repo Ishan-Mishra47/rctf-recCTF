@@ -208,7 +208,7 @@
     &[data-tone='success'] {
       color: var(--success);
       background: var(--success-soft);
-      border-color: color-mix(in srgb, var(--arcade-lime) 34.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lime) 34%, transparent);
       box-shadow:
         inset 0 1px 0 rgb(225 255 242 / 0.14),
         0 0 22px -8px var(--success-glow);
@@ -236,7 +236,7 @@
     font-size: var(--step--2);
     color: var(--error);
     background: var(--error-soft);
-    border: 1px solid color-mix(in srgb, var(--arcade-pink) 28.0%, transparent);
+    border: 1px solid color-mix(in srgb, var(--arcade-pink) 28%, transparent);
     border-radius: var(--radius-md);
 
     :global(svg) {
@@ -257,10 +257,11 @@
     color: var(--accent);
     background: linear-gradient(
       180deg,
-      color-mix(in srgb, var(--arcade-lavender) 22.0%, transparent) 0%,
-      color-mix(in srgb, var(--arcade-lavender) 12.0%, transparent) 100%
+      color-mix(in srgb, var(--arcade-lavender) 22%, transparent) 0%,
+      color-mix(in srgb, var(--arcade-lavender) 12%, transparent) 100%
     );
-    border: 1px solid color-mix(in srgb, var(--arcade-lavender) 34.0%, transparent);
+    border: 1px solid
+      color-mix(in srgb, var(--arcade-lavender) 34%, transparent);
     border-radius: var(--radius-lg);
     box-shadow:
       inset 0 1px 0 rgb(238 242 255 / 0.22),
@@ -274,7 +275,7 @@
 
     &:hover:enabled {
       color: var(--text-1);
-      border-color: color-mix(in srgb, var(--arcade-lavender) 50.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 50%, transparent);
     }
 
     &:active:enabled {

@@ -6,7 +6,9 @@
 
   onMount(() => {
     const setBrowserThemeColor = (theme: string) => {
-      document.querySelector('meta[name="theme-color"]')?.setAttribute('content', theme === 'dark' ? '#171a18' : '#f1f0e9')
+      document
+        .querySelector('meta[name="theme-color"]')
+        ?.setAttribute('content', theme === 'dark' ? '#171a18' : '#f1f0e9')
     }
     const sync = () => {
       dark = document.documentElement.dataset.theme === 'dark'
@@ -23,7 +25,9 @@
     dark = !dark
     const theme = dark ? 'dark' : 'light'
     document.documentElement.dataset.theme = theme
-    document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#171a18' : '#f1f0e9')
+    document
+      .querySelector('meta[name="theme-color"]')
+      ?.setAttribute('content', dark ? '#171a18' : '#f1f0e9')
     localStorage.setItem('theme', theme)
     window.dispatchEvent(new Event('rctf-theme-change'))
   }

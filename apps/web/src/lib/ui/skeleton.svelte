@@ -35,7 +35,7 @@
       background: linear-gradient(
         105deg,
         transparent 25%,
-        color-mix(in srgb, var(--arcade-lavender) 8.0%, transparent) 50%,
+        color-mix(in srgb, var(--arcade-lavender) 8%, transparent) 50%,
         transparent 75%
       );
       transform: translateX(-100%);

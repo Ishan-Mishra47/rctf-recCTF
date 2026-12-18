@@ -54,7 +54,7 @@
 
     &[data-type='error'] {
       color: var(--error);
-      border-color: color-mix(in srgb, var(--arcade-pink) 36.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-pink) 36%, transparent);
       box-shadow:
         var(--bevel-panel),
         0 0 22px -8px var(--error-glow);
@@ -62,7 +62,7 @@
 
     &[data-type='success'] {
       color: var(--success);
-      border-color: color-mix(in srgb, var(--arcade-lime) 36.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lime) 36%, transparent);
       box-shadow:
         var(--bevel-panel),
         0 0 22px -8px var(--success-glow);
@@ -70,7 +70,7 @@
 
     &[data-type='info'] {
       color: var(--info);
-      border-color: color-mix(in srgb, var(--arcade-cyan) 34.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-cyan) 34%, transparent);
     }
   }
 

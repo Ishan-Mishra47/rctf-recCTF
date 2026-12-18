@@ -41,22 +41,40 @@
 
   <backdrop-ornament>
     <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-      <g class="arcade-cabinet" transform="translate(34 250) rotate(-3 150 300)">
-        <path class="cabinet-shell" d="M55 18h206l30 52 24 386-32 184H22L0 454l22-384z" />
+      <g
+        class="arcade-cabinet"
+        transform="translate(34 250) rotate(-3 150 300)"
+      >
+        <path
+          class="cabinet-shell"
+          d="M55 18h206l30 52 24 386-32 184H22L0 454l22-384z"
+        />
         <path class="cabinet-marquee" d="M61 44h190l12 40H48z" />
         <path class="cabinet-glass" d="M48 105h220l13 170H36z" />
-        <path class="cabinet-scene" d="M51 238c49-8 75 2 112-3s71-16 112-8m-207 18h163" />
+        <path
+          class="cabinet-scene"
+          d="M51 238c49-8 75 2 112-3s71-16 112-8m-207 18h163"
+        />
         <path class="cabinet-control" d="m42 313 242 2 11 60-255 1z" />
         <circle class="cabinet-button" cx="225" cy="344" r="12" />
         <circle class="cabinet-button alt" cx="256" cy="344" r="12" />
         <path class="cabinet-stick" d="M85 335v26m-13-12h26" />
         <path class="cabinet-base" d="M28 476h264l-16 127H43z" />
       </g>
-      <g class="arcade-cabinet smaller" transform="translate(1150 385) rotate(4 130 230)">
-        <path class="cabinet-shell" d="M42 12h174l26 43 20 318-25 144H18L0 374l17-319z" />
+      <g
+        class="arcade-cabinet smaller"
+        transform="translate(1150 385) rotate(4 130 230)"
+      >
+        <path
+          class="cabinet-shell"
+          d="M42 12h174l26 43 20 318-25 144H18L0 374l17-319z"
+        />
         <path class="cabinet-marquee" d="M47 35h163l10 32H36z" />
         <path class="cabinet-glass" d="M35 82h188l12 140H25z" />
-        <path class="cabinet-scene" d="M35 199c41-6 61 2 93-3s61-14 99-7m-180 16h143" />
+        <path
+          class="cabinet-scene"
+          d="M35 199c41-6 61 2 93-3s61-14 99-7m-180 16h143"
+        />
         <path class="cabinet-control" d="m30 258 207 1 8 46-218 1z" />
         <circle class="cabinet-button" cx="181" cy="281" r="10" />
         <circle class="cabinet-button alt" cx="207" cy="281" r="10" />
@@ -166,9 +184,21 @@
     --machine-button-alt-edge: #94b09f;
     --machine-stick: #78877c;
     background:
-      radial-gradient(ellipse 52% 42% at 50% 12%, rgb(255 255 255 / .8), transparent 100%),
-      radial-gradient(ellipse 56% 55% at 2% 88%, color-mix(in srgb, var(--arcade-cyan) 8%, transparent), transparent 100%),
-      radial-gradient(ellipse 54% 58% at 98% 82%, color-mix(in srgb, var(--arcade-pink) 7%, transparent), transparent 100%),
+      radial-gradient(
+        ellipse 52% 42% at 50% 12%,
+        rgb(255 255 255 / 0.8),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 56% 55% at 2% 88%,
+        color-mix(in srgb, var(--arcade-cyan) 8%, transparent),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 54% 58% at 98% 82%,
+        color-mix(in srgb, var(--arcade-pink) 7%, transparent),
+        transparent 100%
+      ),
       linear-gradient(180deg, #f4f3ed, var(--bg) 72%);
   }
 
@@ -187,34 +217,55 @@
     --machine-button-alt-edge: #93a69a;
     --machine-stick: #bdc6bc;
     background:
-      radial-gradient(ellipse 52% 42% at 50% 12%, rgb(255 255 255 / .025), transparent 100%),
-      radial-gradient(ellipse 56% 55% at 2% 88%, rgb(168 208 203 / .04), transparent 100%),
-      radial-gradient(ellipse 54% 58% at 98% 82%, rgb(212 170 183 / .035), transparent 100%),
+      radial-gradient(
+        ellipse 52% 42% at 50% 12%,
+        rgb(255 255 255 / 0.025),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 56% 55% at 2% 88%,
+        rgb(168 208 203 / 0.04),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 54% 58% at 98% 82%,
+        rgb(212 170 183 / 0.035),
+        transparent 100%
+      ),
       linear-gradient(180deg, #1a1e1b, var(--bg) 72%);
   }
 
   :global(html[data-theme='dark']) retro-backdrop::before {
-    opacity: .05;
+    opacity: 0.05;
   }
 
   :global(html[data-theme='dark']) retro-backdrop::after {
-    opacity: .2;
+    opacity: 0.2;
   }
 
   retro-backdrop::before {
     content: '';
     position: absolute;
     inset: 8% 0 0;
-    opacity: .18;
-    background: radial-gradient(ellipse 46% 36% at 50% 6%, rgb(255 255 255 / .65), transparent 100%);
+    opacity: 0.18;
+    background: radial-gradient(
+      ellipse 46% 36% at 50% 6%,
+      rgb(255 255 255 / 0.65),
+      transparent 100%
+    );
   }
 
   retro-backdrop::after {
     content: '';
     position: absolute;
     inset: 20% -10% 0;
-    background: linear-gradient(112deg, transparent 38%, rgb(255 255 255 / .14) 48%, transparent 58%);
-    opacity: .55;
+    background: linear-gradient(
+      112deg,
+      transparent 38%,
+      rgb(255 255 255 / 0.14) 48%,
+      transparent 58%
+    );
+    opacity: 0.55;
     animation: fog-drift 36s ease-in-out infinite alternate;
   }
 
@@ -233,7 +284,7 @@
     );
     transform: translate3d(0, 0, 0);
     transition: background 360ms ease;
-    opacity: .35;
+    opacity: 0.35;
 
     @media (prefers-reduced-motion: no-preference) {
       animation: horizon-breathe 18s ease-in-out infinite alternate;
@@ -245,31 +296,87 @@
     inset-inline: 0;
     inset-block-end: 0;
     block-size: 21%;
-    opacity: .5;
+    opacity: 0.5;
     background:
-      radial-gradient(ellipse 21% 28% at 15% 78%, rgb(155 162 159 / .13), transparent 100%),
-      radial-gradient(ellipse 16% 18% at 84% 82%, rgb(155 162 159 / .1), transparent 100%),
-      linear-gradient(180deg, transparent, rgb(206 209 203 / .22));
+      radial-gradient(
+        ellipse 21% 28% at 15% 78%,
+        rgb(155 162 159 / 0.13),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 16% 18% at 84% 82%,
+        rgb(155 162 159 / 0.1),
+        transparent 100%
+      ),
+      linear-gradient(180deg, transparent, rgb(206 209 203 / 0.22));
   }
 
   backdrop-ornament {
     position: absolute;
     inset: 0;
     z-index: 1;
-    opacity: .43;
-    mask-image: linear-gradient(180deg, transparent 2%, #000 18% 90%, transparent 100%);
+    opacity: 0.43;
+    mask-image: linear-gradient(
+      180deg,
+      transparent 2%,
+      #000 18% 90%,
+      transparent 100%
+    );
 
-    svg { display: block; inline-size: 100%; block-size: 100%; }
-    .cabinet-shell { fill: var(--machine-shell); stroke: var(--machine-shell-edge); stroke-width: 2; stroke-linejoin: round; }
-    .cabinet-marquee { fill: var(--machine-marquee); stroke: var(--machine-marquee-edge); stroke-width: 1.5; }
-    .cabinet-glass { fill: var(--machine-glass); stroke: var(--machine-glass-edge); stroke-width: 1.5; }
-    .cabinet-scene { fill: none; stroke: #aebeb5; stroke-width: 2; stroke-linecap: round; }
-    .cabinet-control { fill: var(--machine-control); stroke: var(--machine-control-edge); stroke-width: 1.5; }
-    .cabinet-button { fill: var(--machine-button); stroke: var(--machine-button-edge); stroke-width: 1.5; }
-    .cabinet-button.alt { fill: var(--machine-button-alt); stroke: var(--machine-button-alt-edge); }
-    .cabinet-stick { stroke: var(--machine-stick); stroke-width: 5; stroke-linecap: round; }
-    .cabinet-base { fill: var(--machine-shell); stroke: var(--machine-shell-edge); stroke-width: 1.5; }
-    .smaller { opacity: .82; }
+    svg {
+      display: block;
+      inline-size: 100%;
+      block-size: 100%;
+    }
+    .cabinet-shell {
+      fill: var(--machine-shell);
+      stroke: var(--machine-shell-edge);
+      stroke-width: 2;
+      stroke-linejoin: round;
+    }
+    .cabinet-marquee {
+      fill: var(--machine-marquee);
+      stroke: var(--machine-marquee-edge);
+      stroke-width: 1.5;
+    }
+    .cabinet-glass {
+      fill: var(--machine-glass);
+      stroke: var(--machine-glass-edge);
+      stroke-width: 1.5;
+    }
+    .cabinet-scene {
+      fill: none;
+      stroke: #aebeb5;
+      stroke-width: 2;
+      stroke-linecap: round;
+    }
+    .cabinet-control {
+      fill: var(--machine-control);
+      stroke: var(--machine-control-edge);
+      stroke-width: 1.5;
+    }
+    .cabinet-button {
+      fill: var(--machine-button);
+      stroke: var(--machine-button-edge);
+      stroke-width: 1.5;
+    }
+    .cabinet-button.alt {
+      fill: var(--machine-button-alt);
+      stroke: var(--machine-button-alt-edge);
+    }
+    .cabinet-stick {
+      stroke: var(--machine-stick);
+      stroke-width: 5;
+      stroke-linecap: round;
+    }
+    .cabinet-base {
+      fill: var(--machine-shell);
+      stroke: var(--machine-shell-edge);
+      stroke-width: 1.5;
+    }
+    .smaller {
+      opacity: 0.82;
+    }
   }
 
   backdrop-mist {
@@ -283,9 +390,21 @@
     opacity: 1;
     filter: blur(19px);
     background:
-      radial-gradient(ellipse 58% 52% at 36% 65%, rgb(129 137 136 / .48), transparent 100%),
-      radial-gradient(ellipse 66% 48% at 68% 76%, rgb(151 158 157 / .42), transparent 100%),
-      radial-gradient(ellipse 42% 40% at 18% 78%, rgb(112 121 121 / .34), transparent 100%);
+      radial-gradient(
+        ellipse 58% 52% at 36% 65%,
+        rgb(129 137 136 / 0.48),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 66% 48% at 68% 76%,
+        rgb(151 158 157 / 0.42),
+        transparent 100%
+      ),
+      radial-gradient(
+        ellipse 42% 40% at 18% 78%,
+        rgb(112 121 121 / 0.34),
+        transparent 100%
+      );
     animation: mist-drift 28s ease-in-out infinite alternate;
     will-change: transform, opacity;
   }
@@ -294,12 +413,29 @@
     position: absolute;
     z-index: 2;
     inset: -18% -12%;
-    opacity: .27;
+    opacity: 0.27;
     background-image:
-      repeating-linear-gradient(106deg, transparent 0 49px, rgb(55 61 63 / .16) 50px, transparent 51px 112px),
-      repeating-linear-gradient(104deg, transparent 0 86px, rgb(48 53 55 / .58) 87px, transparent 88px 171px);
-    background-size: 180px 220px, 250px 280px;
-    mask-image: linear-gradient(180deg, transparent 0%, #000 18% 78%, transparent 100%);
+      repeating-linear-gradient(
+        106deg,
+        transparent 0 49px,
+        rgb(55 61 63 / 0.16) 50px,
+        transparent 51px 112px
+      ),
+      repeating-linear-gradient(
+        104deg,
+        transparent 0 86px,
+        rgb(48 53 55 / 0.58) 87px,
+        transparent 88px 171px
+      );
+    background-size:
+      180px 220px,
+      250px 280px;
+    mask-image: linear-gradient(
+      180deg,
+      transparent 0%,
+      #000 18% 78%,
+      transparent 100%
+    );
     /* Move only vertically and end on the shared repeat interval so the
        raindrops fall straight down and the loop returns to the same frame. */
     animation: rain-fall 40s linear infinite;
@@ -307,8 +443,18 @@
 
   :global(html[data-theme='dark']) retro-backdrop backdrop-rain {
     background-image:
-      repeating-linear-gradient(106deg, transparent 0 49px, rgb(255 255 255 / .28) 50px, transparent 51px 112px),
-      repeating-linear-gradient(104deg, transparent 0 86px, rgb(255 255 255 / .4) 87px, transparent 88px 171px);
+      repeating-linear-gradient(
+        106deg,
+        transparent 0 49px,
+        rgb(255 255 255 / 0.28) 50px,
+        transparent 51px 112px
+      ),
+      repeating-linear-gradient(
+        104deg,
+        transparent 0 86px,
+        rgb(255 255 255 / 0.4) 87px,
+        transparent 88px 171px
+      );
   }
 
   retro-backdrop[data-paused] backdrop-mist,
@@ -378,26 +524,48 @@
   }
 
   @keyframes fog-drift {
-    from { transform: translate3d(-1%, 0, 0); }
-    to { transform: translate3d(1%, -1%, 0); }
+    from {
+      transform: translate3d(-1%, 0, 0);
+    }
+    to {
+      transform: translate3d(1%, -1%, 0);
+    }
   }
 
   @keyframes mist-drift {
-    from { transform: translate3d(-1.5%, 0, 0) scale(1); opacity: .84; }
-    to { transform: translate3d(2%, -2%, 0) scale(1.04); opacity: 1; }
+    from {
+      transform: translate3d(-1.5%, 0, 0) scale(1);
+      opacity: 0.84;
+    }
+    to {
+      transform: translate3d(2%, -2%, 0) scale(1.04);
+      opacity: 1;
+    }
   }
 
   @keyframes rain-fall {
-    from { background-position: 0 0, 0 0; }
-    to { background-position: 0 3080px, 0 3080px; }
+    from {
+      background-position:
+        0 0,
+        0 0;
+    }
+    to {
+      background-position:
+        0 3080px,
+        0 3080px;
+    }
   }
 
-  retro-backdrop[data-paused]::after { animation-play-state: paused; }
+  retro-backdrop[data-paused]::after {
+    animation-play-state: paused;
+  }
 
   @media (prefers-reduced-motion: reduce) {
     retro-backdrop::after,
     backdrop-mist,
-    backdrop-rain { animation: none; }
+    backdrop-rain {
+      animation: none;
+    }
   }
 
   @media (forced-colors: active) {

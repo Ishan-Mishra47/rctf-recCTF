@@ -40,9 +40,11 @@
     display: flex;
     flex-direction: column;
     gap: var(--space-s);
-    border-radius: .8rem;
+    border-radius: 0.8rem;
     border: 1px solid var(--cabinet-edge, var(--border-subtle));
-    box-shadow: var(--bevel-panel), 0 .65rem 1.6rem rgb(55 60 50 / 0.06);
+    box-shadow:
+      var(--bevel-panel),
+      0 0.65rem 1.6rem rgb(55 60 50 / 0.06);
     background: var(--surface-gradient-1);
 
     &[data-elevation='2'] {
@@ -91,7 +93,7 @@
     inline-size: 7px;
     block-size: 7px;
     pointer-events: none;
-    border-color: color-mix(in srgb, var(--arcade-lavender) 28.0%, transparent);
+    border-color: color-mix(in srgb, var(--arcade-lavender) 28%, transparent);
 
     &[data-corner='tl'] {
       inset-block-start: 6px;

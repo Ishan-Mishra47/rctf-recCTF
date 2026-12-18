@@ -58,7 +58,7 @@
     display: block;
     block-size: 100%;
     border-radius: 2px;
-    background: color-mix(in srgb, var(--arcade-lavender) 8.0%, transparent);
+    background: color-mix(in srgb, var(--arcade-lavender) 8%, transparent);
     transition:
       background-color var(--motion-med) var(--ease-spring),
       box-shadow var(--motion-med) var(--ease-spring);

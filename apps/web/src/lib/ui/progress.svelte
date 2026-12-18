@@ -49,7 +49,7 @@
     block-size: 100%;
     background: linear-gradient(
       90deg,
-      color-mix(in srgb, var(--arcade-lavender) 55.0%, transparent) 0%,
+      color-mix(in srgb, var(--arcade-lavender) 55%, transparent) 0%,
       var(--accent) 100%
     );
     border-radius: var(--radius-full);

@@ -275,7 +275,11 @@
       &[data-active] {
         color: var(--accent);
         background: var(--accent-soft);
-        border-color: color-mix(in srgb, var(--arcade-lavender) 28.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 28%,
+          transparent
+        );
         box-shadow: inset 0 1px 0 var(--highlight);
       }
 

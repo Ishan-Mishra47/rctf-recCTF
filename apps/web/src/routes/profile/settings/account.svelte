@@ -303,7 +303,7 @@
     font-size: var(--step--1);
     color: var(--error);
     background: var(--error-soft);
-    border: 1px solid color-mix(in srgb, var(--arcade-pink) 28.0%, transparent);
+    border: 1px solid color-mix(in srgb, var(--arcade-pink) 28%, transparent);
     border-radius: var(--radius-md);
   }
 </style>

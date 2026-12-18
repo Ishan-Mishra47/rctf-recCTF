@@ -124,12 +124,18 @@
     position: relative;
     display: block;
     background:
-      radial-gradient(ellipse at 100% 0%, color-mix(in srgb, var(--arcade-cyan) 4%, transparent), transparent 44%),
+      radial-gradient(
+        ellipse at 100% 0%,
+        color-mix(in srgb, var(--arcade-cyan) 4%, transparent),
+        transparent 44%
+      ),
       var(--surface-gradient-1);
     border: 1px solid var(--cabinet-edge);
     border-block-end: none;
     border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
-    box-shadow: var(--bevel-panel), inset 0 0 2rem color-mix(in srgb, var(--arcade-cyan) 2.5%, transparent);
+    box-shadow:
+      var(--bevel-panel),
+      inset 0 0 2rem color-mix(in srgb, var(--arcade-cyan) 2.5%, transparent);
 
     &[data-main] {
       grid-area: 1 / 1 / -1 / 2;
@@ -182,7 +188,11 @@
       &[data-selected] {
         color: var(--accent);
         background: var(--accent-soft);
-        border-color: color-mix(in srgb, var(--arcade-lavender) 34.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 34%,
+          transparent
+        );
         box-shadow: inset 0 1px 0 var(--highlight);
       }
     }

@@ -109,7 +109,11 @@
       &[data-selected] {
         color: var(--accent);
         background: var(--accent-soft);
-        border-color: color-mix(in srgb, var(--arcade-lavender) 30.0%, transparent);
+        border-color: color-mix(
+          in srgb,
+          var(--arcade-lavender) 30%,
+          transparent
+        );
       }
 
       &:focus-visible {

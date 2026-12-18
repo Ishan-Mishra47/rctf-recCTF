@@ -166,7 +166,10 @@
     box-shadow: var(--bevel-inset);
 
     &:focus-within {
-      border-color: var(--hue-edge, color-mix(in srgb, var(--arcade-lavender) 65.0%, transparent));
+      border-color: var(
+        --hue-edge,
+        color-mix(in srgb, var(--arcade-lavender) 65%, transparent)
+      );
       box-shadow: var(--bevel-inset), var(--focus-ring-glow);
     }
 

@@ -45,7 +45,7 @@
     inline-size: 5px;
     block-size: 5px;
     border-radius: 1px;
-    background: color-mix(in srgb, var(--arcade-lavender) 35.0%, transparent);
+    background: color-mix(in srgb, var(--arcade-lavender) 35%, transparent);
     box-shadow: 0 0 8px var(--accent-glow);
   }
 

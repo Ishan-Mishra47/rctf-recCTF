@@ -37,12 +37,12 @@
     &:focus,
     &:focus-visible {
       outline: none;
-      border-color: color-mix(in srgb, var(--arcade-lavender) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 65%, transparent);
       box-shadow: var(--bevel-inset), var(--focus-ring-glow);
     }
 
     &[aria-invalid='true'] {
-      border-color: color-mix(in srgb, var(--arcade-pink) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-pink) 65%, transparent);
       box-shadow:
         var(--bevel-inset),
         0 0 0 3px var(--error-glow);

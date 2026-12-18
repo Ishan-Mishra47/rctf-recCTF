@@ -17,13 +17,13 @@ No reference logo, event name, copy, artwork, sponsor content, icon, or font is 
 
 ## Mapping to rCTF
 
-| Observed reference pattern | Existing rCTF surface | Applied treatment |
-| --- | --- | --- |
-| Event identity beside a destination panel | Home (`/`) | Event name and status from existing client config, with links to existing Challenges and Scoreboard routes. Existing configured home content and sponsor data remain below. |
+| Observed reference pattern                     | Existing rCTF surface      | Applied treatment                                                                                                                                                                                                           |
+| ---------------------------------------------- | -------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Event identity beside a destination panel      | Home (`/`)                 | Event name and status from existing client config, with links to existing Challenges and Scoreboard routes. Existing configured home content and sponsor data remain below.                                                 |
 | Category rail, challenge list, selected detail | Challenges (`/challenges`) | A distinct route-level workspace with category filters, searchable one-column challenge rows, solve status/points and a persistent selected-challenge preview. Existing full details dialog and deep links remain in place. |
-| Large content sections and compact metadata | Scoreboard (`/scores`) | Clear Scoreboard heading with top teams, rankings and score history sections; existing filters, graph, solve matrix, self-team dock and pagination remain reachable. |
-| Fixed menu and route navigation | Shared app navigation | Existing desktop navigation and mobile menu remain, including account, team and admin actions. |
-| Reference information sections | No equivalent rCTF route | Omitted. No dates, prizes, FAQs, or sponsor records are invented. Existing configured home content and sponsors are retained. |
+| Large content sections and compact metadata    | Scoreboard (`/scores`)     | Clear Scoreboard heading with top teams, rankings and score history sections; existing filters, graph, solve matrix, self-team dock and pagination remain reachable.                                                        |
+| Fixed menu and route navigation                | Shared app navigation      | Existing desktop navigation and mobile menu remain, including account, team and admin actions.                                                                                                                              |
+| Reference information sections                 | No equivalent rCTF route   | Omitted. No dates, prizes, FAQs, or sponsor records are invented. Existing configured home content and sponsors are retained.                                                                                               |
 
 ## Tokens and presentation
 

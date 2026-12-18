@@ -175,8 +175,12 @@
 
 <style>
   code-editor-shell {
-    --code-guide: color-mix(in srgb, var(--arcade-lavender) 14.0%, transparent);
-    --code-guide-active: color-mix(in srgb, var(--arcade-lavender) 36.0%, transparent);
+    --code-guide: color-mix(in srgb, var(--arcade-lavender) 14%, transparent);
+    --code-guide-active: color-mix(
+      in srgb,
+      var(--arcade-lavender) 36%,
+      transparent
+    );
     --code-key: var(--arcade-lime);
     --code-string: var(--arcade-lavender);
     --code-literal: var(--arcade-cyan);
@@ -196,12 +200,12 @@
     box-shadow: var(--bevel-inset);
 
     &:focus-within {
-      border-color: color-mix(in srgb, var(--arcade-lavender) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 65%, transparent);
       box-shadow: var(--bevel-inset), var(--focus-ring-glow);
     }
 
     &[data-invalid] {
-      border-color: color-mix(in srgb, var(--arcade-pink) 65.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-pink) 65%, transparent);
       box-shadow:
         var(--bevel-inset),
         0 0 0 3px var(--error-glow);

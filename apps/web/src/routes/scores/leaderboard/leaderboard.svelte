@@ -619,10 +619,10 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas:
-      "dais"
-      "roster"
-      "chronicle"
-      "pages";
+      'dais'
+      'roster'
+      'chronicle'
+      'pages';
     align-items: start;
     gap: clamp(1rem, 2vw, 1.5rem);
     min-block-size: 0;
@@ -630,28 +630,38 @@
     @media (width >= 72rem) {
       grid-template-columns: minmax(0, 1.5fr) minmax(21rem, 0.8fr);
       grid-template-areas:
-        "dais dais"
-        "roster chronicle"
-        "pages pages";
+        'dais dais'
+        'roster chronicle'
+        'pages pages';
     }
   }
 
   high-score-hall:not(:has(podium-section)) {
     grid-template-areas:
-      "roster"
-      "chronicle"
-      "pages";
+      'roster'
+      'chronicle'
+      'pages';
     @media (width >= 72rem) {
       grid-template-areas:
-        "roster chronicle"
-        "pages pages";
+        'roster chronicle'
+        'pages pages';
     }
   }
 
-  high-score-hall > :global(ui-panel) { grid-area: chronicle; min-inline-size: 0; }
-  high-score-hall > podium-section { grid-area: dais; }
-  high-score-hall > roster-section { grid-area: roster; min-inline-size: 0; }
-  high-score-hall > :global(.console-pagination) { grid-area: pages; }
+  high-score-hall > :global(ui-panel) {
+    grid-area: chronicle;
+    min-inline-size: 0;
+  }
+  high-score-hall > podium-section {
+    grid-area: dais;
+  }
+  high-score-hall > roster-section {
+    grid-area: roster;
+    min-inline-size: 0;
+  }
+  high-score-hall > :global(.console-pagination) {
+    grid-area: pages;
+  }
 
   timeline-head {
     display: flex;
@@ -790,7 +800,7 @@
     &[data-active] {
       color: var(--accent);
       background: var(--accent-soft);
-      border-color: color-mix(in srgb, var(--arcade-lavender) 45.0%, transparent);
+      border-color: color-mix(in srgb, var(--arcade-lavender) 45%, transparent);
     }
 
     &:focus-visible {

@@ -113,7 +113,9 @@
 
     <handheld-deck aria-hidden="true">
       <deck-dpad><i></i></deck-dpad>
-      <deck-speaker><i></i><i></i><i></i><i></i><i></i><i></i><i></i></deck-speaker>
+      <deck-speaker
+        ><i></i><i></i><i></i><i></i><i></i><i></i><i></i></deck-speaker
+      >
       <deck-actions><i></i><i></i></deck-actions>
     </handheld-deck>
   </challenge-details>
@@ -137,9 +139,11 @@
     min-block-size: 0;
     overflow: hidden;
     border: 1px solid var(--cabinet-edge);
-    border-radius: .68rem;
+    border-radius: 0.68rem;
     background: var(--surface-1);
-    box-shadow: inset 0 1px 0 var(--highlight), inset 0 0 0 3px color-mix(in srgb, var(--cabinet-edge) 34%, transparent);
+    box-shadow:
+      inset 0 1px 0 var(--highlight),
+      inset 0 0 0 3px color-mix(in srgb, var(--cabinet-edge) 34%, transparent);
 
     &[data-empty] {
       align-items: center;
@@ -158,7 +162,7 @@
     justify-content: space-between;
     gap: 1rem;
     min-block-size: 3.2rem;
-    padding: .45rem 1.25rem;
+    padding: 0.45rem 1.25rem;
     border-block-start: 1px solid var(--border-subtle);
     background: linear-gradient(180deg, var(--surface-3), var(--surface-2));
   }
@@ -168,9 +172,11 @@
     display: block;
     inline-size: 1.9rem;
     aspect-ratio: 1;
-    border-radius: .5rem;
+    border-radius: 0.5rem;
     background: var(--surface-inset);
-    box-shadow: inset 0 1px 2px rgb(55 60 50 / .12), 0 1px 0 rgb(255 255 255 / .78);
+    box-shadow:
+      inset 0 1px 2px rgb(55 60 50 / 0.12),
+      0 1px 0 rgb(255 255 255 / 0.78);
 
     &::before,
     &::after {
@@ -178,18 +184,24 @@
       position: absolute;
       inset: 50% auto auto 50%;
       background: var(--text-3);
-      border-radius: .14rem;
+      border-radius: 0.14rem;
       transform: translate(-50%, -50%);
     }
 
-    &::before { inline-size: .5rem; block-size: 1.45rem; }
-    &::after { inline-size: 1.45rem; block-size: .5rem; }
+    &::before {
+      inline-size: 0.5rem;
+      block-size: 1.45rem;
+    }
+    &::after {
+      inline-size: 1.45rem;
+      block-size: 0.5rem;
+    }
   }
 
   deck-dpad i {
     position: absolute;
     inset: 50% auto auto 50%;
-    inline-size: .28rem;
+    inline-size: 0.28rem;
     aspect-ratio: 1;
     border-radius: 50%;
     background: var(--surface-3);
@@ -198,24 +210,32 @@
 
   deck-speaker {
     display: flex;
-    gap: .25rem;
+    gap: 0.25rem;
 
-    i { inline-size: .23rem; aspect-ratio: 1; border-radius: 50%; background: var(--text-4); opacity: .7; }
+    i {
+      inline-size: 0.23rem;
+      aspect-ratio: 1;
+      border-radius: 50%;
+      background: var(--text-4);
+      opacity: 0.7;
+    }
   }
 
   deck-actions {
     display: flex;
-    gap: .4rem;
+    gap: 0.4rem;
     transform: rotate(-15deg);
 
     i {
       display: block;
-      inline-size: .82rem;
+      inline-size: 0.82rem;
       aspect-ratio: 1;
       border: 1px solid var(--hue-edge);
       border-radius: 50%;
       background: color-mix(in srgb, var(--hue-fill) 70%, var(--surface-4));
-      box-shadow: inset 0 1px 1px rgb(255 255 255 / .8), 0 1px 1px rgb(55 60 50 / .12);
+      box-shadow:
+        inset 0 1px 1px rgb(255 255 255 / 0.8),
+        0 1px 1px rgb(55 60 50 / 0.12);
     }
   }
 
@@ -275,8 +295,15 @@
   }
 
   @media (width < 40rem) {
-    handheld-deck { min-block-size: 2.7rem; padding-inline: .8rem; }
-    deck-speaker { gap: .16rem; }
-    deck-speaker i { inline-size: .18rem; }
+    handheld-deck {
+      min-block-size: 2.7rem;
+      padding-inline: 0.8rem;
+    }
+    deck-speaker {
+      gap: 0.16rem;
+    }
+    deck-speaker i {
+      inline-size: 0.18rem;
+    }
   }
 </style>
