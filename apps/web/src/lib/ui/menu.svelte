@@ -1,0 +1,152 @@
+<script lang="ts">
+  import * as menu from '@zag-js/menu'
+  import { normalizeProps, useMachine } from '@zag-js/svelte'
+  import { IconCheck } from '$lib/icons'
+  import Portal from '$lib/ui/portal.svelte'
+  import type { Component, Snippet } from 'svelte'
+
+  export type MenuItem = {
+    value: string
+    label: string
+    icon?: Component
+    href?: string
+    onSelect?: () => void
+    checked?: boolean
+  }
+
+  type Props = {
+    label: string
+    items: MenuItem[]
+    placement?: 'bottom-start' | 'bottom-end'
+    sameWidth?: boolean
+    trigger: Snippet<[{ props: Record<string, unknown> }]>
+  }
+
+  let {
+    label,
+    items,
+    placement = 'bottom-start',
+    sameWidth = false,
+    trigger,
+  }: Props = $props()
+
+  const id = $props.id()
+  const service = useMachine(menu.machine, () => ({
+    id,
+    'aria-label': label,
+    positioning: { placement, sameWidth },
+    onSelect({ value }: { value: string }) {
+      items.find(item => item.value === value)?.onSelect?.()
+    },
+  }))
+  const api = $derived(menu.connect(service, normalizeProps))
+
+  const triggerProps = $derived(
+    api.getTriggerProps() as Record<string, unknown>
+  )
+</script>
+
+{@render trigger({ props: triggerProps })}
+
+<Portal>
+  <div {...api.getPositionerProps()}>
+    <div {...api.getContentProps()} data-same-width={sameWidth || undefined}>
+      {#each items as item (item.value)}
+        {@const Icon = item.icon}
+        {#if item.href}
+          <a {...api.getItemProps({ value: item.value })} href={item.href}>
+            {#if Icon}<Icon />{/if}
+            {item.label}
+          </a>
+        {:else if item.checked !== undefined}
+          <div
+            {...api.getOptionItemProps({
+              type: 'radio',
+              value: item.value,
+              checked: item.checked,
+            })}
+          >
+            {#if Icon}<Icon />{/if}
+            <span>{item.label}</span>
+            <option-check aria-hidden="true"><IconCheck /></option-check>
+          </div>
+        {:else}
+          <div {...api.getItemProps({ value: item.value })}>
+            {#if Icon}<Icon />{/if}
+            {item.label}
+          </div>
+        {/if}
+      {/each}
+    </div>
+  </div>
+</Portal>
+
+<style>
+  [data-part='content'] {
+    z-index: var(--layer-popover);
+    display: flex;
+    flex-direction: column;
+    gap: 0.125rem;
+    min-inline-size: var(--menu-min-width, 12.5rem);
+    max-block-size: min(18rem, var(--available-height, 18rem));
+    overflow-y: auto;
+    overscroll-behavior: none;
+    padding: 0.375rem;
+    background: var(--surface-gradient-2);
+    border: 1px solid var(--border-strong);
+    border-radius: var(--radius-lg);
+    box-shadow: var(--bevel-panel), var(--shadow-hi);
+
+    &[data-same-width] {
+      min-inline-size: 0;
+    }
+
+    &:focus-visible {
+      outline: none;
+    }
+  }
+
+  [data-part='item'] {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2xs);
+    padding: 0.45rem 0.625rem;
+    font-size: var(--step--1);
+    color: var(--text-2);
+    text-decoration: none;
+    cursor: pointer;
+    border-radius: var(--radius-sm);
+    transition:
+      background var(--motion-fast) var(--ease-spring),
+      color var(--motion-fast) var(--ease-spring);
+
+    &[data-highlighted] {
+      color: var(--text-1);
+      background: var(--surface-3);
+      box-shadow: inset 0 1px 0 var(--highlight);
+    }
+
+    :global(svg) {
+      inline-size: 1em;
+      block-size: 1em;
+      flex-shrink: 0;
+    }
+
+    &[role='menuitemradio'] span {
+      overflow: hidden;
+      white-space: nowrap;
+      text-overflow: ellipsis;
+    }
+  }
+
+  option-check {
+    display: flex;
+    margin-inline-start: auto;
+    padding-inline-start: var(--space-2xs);
+    color: var(--accent);
+
+    [data-part='item'][data-state='unchecked'] & {
+      visibility: hidden;
+    }
+  }
+</style>

@@ -1,0 +1,97 @@
+:root {
+  --radius-xs:   0.18rem;
+  --radius-sm:   0.25rem;
+  --radius-md:   0.35rem;
+  --radius-lg:   0.46rem;
+  --radius-xl:   0.58rem;
+  --radius-2xl:  0.7rem;
+  --radius-3xl:  0.8rem;
+  --radius-4xl:  0.9rem;
+  --radius-full: 9999px;
+
+  /* ── 3D-in-2D Depth Shadows & Bevel Lighting (Top-Left Light Source) ────── */
+  --shadow-lo:
+    0 1px 2px rgb(53 57 48 / 0.08),
+    0 6px 14px -4px rgb(53 57 48 / 0.1);
+  --shadow-md:
+    0 2px 5px rgb(53 57 48 / 0.08),
+    0 14px 28px -8px rgb(53 57 48 / 0.13);
+  --shadow-hi:
+    0 4px 10px rgb(53 57 48 / 0.1),
+    0 24px 52px -12px rgb(53 57 48 / 0.16);
+
+  --bevel-surface:
+    inset 0 1px 0 var(--highlight),
+    inset 0 -1px 0 rgb(70 73 65 / 0.08),
+    0 0 0 1px var(--border-dark);
+
+  --bevel-panel:
+    inset 0 1px 0 var(--highlight),
+    inset 0 -1px 0 rgb(70 73 65 / 0.08),
+    0 0 0 1px var(--border-dark),
+    var(--shadow-md);
+
+  --bevel-inset:
+    inset 0 2px 5px rgb(70 73 65 / 0.1),
+    inset 0 1px 1px rgb(70 73 65 / 0.06),
+    inset 0 -1px 0 rgb(255 255 255 / 0.72);
+
+  --bevel-button:
+    inset 0 1px 0 var(--highlight-strong),
+    inset 0 -1px 0 rgb(70 73 65 / 0.08),
+    0 2px 0 rgb(70 73 65 / 0.12),
+    var(--shadow-lo);
+
+  --bevel-button-pressed:
+    inset 0 1px 2px rgb(70 73 65 / 0.14),
+    0 0 0 rgb(70 73 65 / 0.08);
+
+  --surface-gradient-1: linear-gradient(
+    155deg,
+    var(--surface-1) 0%,
+    var(--surface-1) 55%,
+    var(--surface-2) 100%
+  );
+
+  --surface-gradient-2: linear-gradient(
+    155deg,
+    var(--surface-2) 0%,
+    var(--surface-2) 55%,
+    var(--surface-3) 100%
+  );
+
+  --focus-ring-glow: 0 0 0 3px var(--accent-glow);
+}
+
+html[data-theme='dark'] {
+  --shadow-lo:
+    0 1px 2px rgb(0 0 0 / .2),
+    0 6px 14px -4px rgb(0 0 0 / .24);
+  --shadow-md:
+    0 2px 5px rgb(0 0 0 / .24),
+    0 14px 28px -8px rgb(0 0 0 / .32);
+  --shadow-hi:
+    0 4px 10px rgb(0 0 0 / .28),
+    0 24px 52px -12px rgb(0 0 0 / .42);
+  --bevel-surface:
+    inset 0 1px 0 var(--highlight),
+    inset 0 -1px 0 rgb(0 0 0 / .2),
+    0 0 0 1px var(--border-dark);
+  --bevel-panel:
+    inset 0 1px 0 var(--highlight),
+    inset 0 -1px 0 rgb(0 0 0 / .2),
+    0 0 0 1px var(--border-dark),
+    var(--shadow-md);
+  --bevel-inset:
+    inset 0 2px 5px rgb(0 0 0 / .24),
+    inset 0 1px 1px rgb(0 0 0 / .16),
+    inset 0 -1px 0 rgb(255 255 255 / .05);
+  --bevel-button:
+    inset 0 1px 0 var(--highlight-strong),
+    inset 0 -1px 0 rgb(0 0 0 / .16),
+    0 2px 0 rgb(0 0 0 / .28),
+    var(--shadow-lo);
+  --bevel-button-pressed:
+    inset 0 1px 2px rgb(0 0 0 / .34),
+    0 0 0 rgb(0 0 0 / .28);
+}

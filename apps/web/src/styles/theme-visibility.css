@@ -1,0 +1,20 @@
+[data-theme-visible] {
+  display: contents;
+}
+
+/* Light assets are the default; dark variants show when the user switches. */
+[data-theme-visible='light'] {
+  display: contents;
+}
+
+[data-theme-visible='dark'] {
+  display: none !important;
+}
+
+[data-theme='dark'] [data-theme-visible='light'] {
+  display: none !important;
+}
+
+[data-theme='dark'] [data-theme-visible='dark'] {
+  display: contents !important;
+}

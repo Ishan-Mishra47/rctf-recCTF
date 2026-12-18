@@ -1,0 +1,667 @@
+:root {
+  color-scheme: light;
+
+  /* Warm paper, painted enamel and soft colors inspired by vintage cabinets. */
+  --bg:            #f1f0e9;
+  /* Four shared glass levels for cards, panels, and inset controls. */
+  --surface-inset: rgb(228 228 220 / 0.62);
+  --surface-1:     rgb(251 250 245 / 0.92);
+  --surface-2:     rgb(246 245 239 / 0.82);
+  --surface-3:     rgb(236 236 228 / 0.72);
+  --surface-4:     rgb(222 223 215 / 0.82);
+  --surface-5:     rgb(206 209 200 / 0.92);
+
+  --arcade-cyan:    #587b7a;
+  --arcade-pink:    #986b79;
+  --arcade-lime:    #657a53;
+  --arcade-amber:   #8e7449;
+  --arcade-lavender:#77758a;
+  --cabinet-edge:   rgb(75 82 76 / 0.22);
+  --cabinet-case:   rgb(232 231 222 / 0.82);
+  --cabinet-dark:   rgb(214 214 205 / 0.82);
+  --screen-deep:    rgb(233 238 232 / 0.62);
+  --screen-glow:    rgb(119 158 151 / 0.14);
+  --fog:            rgb(255 255 255 / 0.34);
+  --ember:          var(--arcade-amber);
+  --ember-fill:     rgb(228 210 173 / 0.32);
+  --ember-edge:     rgb(142 116 73 / 0.38);
+  --ember-glow:     rgb(228 210 173 / 0.2);
+  --moon:           var(--arcade-cyan);
+  --moon-fill:      rgb(185 223 225 / 0.4);
+  --moon-edge:      rgb(88 123 122 / 0.4);
+  --moon-glow:      rgb(185 223 225 / 0.24);
+  --engraving:      color-mix(in srgb, var(--arcade-lavender) 20%, transparent);
+  --vignette:       rgb(244 243 236 / 0.08);
+  --god-ray:        rgb(255 255 255 / 0.18);
+
+  /* ── Borders, Highlights & Edge-Sharpening ──────────────────────────────── */
+  --border-subtle: rgb(72 80 73 / 0.13);
+  --border-strong: rgb(72 80 73 / 0.23);
+  --border-dark:   rgb(71 77 68 / 0.12);
+  --highlight:        rgb(255 255 255 / 0.7);
+  --highlight-strong: rgb(255 255 255 / 0.92);
+
+  /* ── Text Hierarchy (Pale Off-White & Muted Gray-Lilac, WCAG AA+) ──────── */
+  --text-1: #303632;
+  --text-2: #515a54;
+  --text-3: #68736a;
+  --text-4: #798278;
+
+  /* Cyan is the primary control color; pink marks secondary arcade moments. */
+  --accent:            var(--arcade-cyan);
+  --accent-hover:      #496d6c;
+  --accent-ink:        #ffffff;
+  --accent-soft:       var(--moon-fill);
+  --accent-soft-hover: rgb(185 223 225 / 0.55);
+  --accent-glow:       var(--moon-glow);
+
+  /* ── Semantic Pale Palette ──────────────────────────────────────────────── */
+  --success:       var(--arcade-lime);
+  --success-soft:  rgb(201 220 185 / 0.48);
+  --success-hover: rgb(201 220 185 / 0.66);
+  --success-glow:  rgb(201 220 185 / 0.18);
+
+  --warning:       var(--arcade-amber);
+  --warning-soft:  rgb(228 210 173 / 0.48);
+  --warning-glow:  rgb(228 210 173 / 0.18);
+
+  --error:         var(--arcade-pink);
+  --error-soft:    rgb(226 192 207 / 0.48);
+  --error-hover:   rgb(226 192 207 / 0.65);
+  --error-glow:    rgb(226 192 207 / 0.19);
+
+  --info:          var(--moon);
+  --info-soft:     var(--moon-fill);
+  --info-glow:     var(--moon-glow);
+
+  /* ── Medal & Self Pale Accents ──────────────────────────────────────────── */
+  --gold:        #866f3f;
+  --gold-soft:   rgb(228 210 173 / 0.14);
+  --silver:      #68716d;
+  --silver-soft: rgb(217 219 226 / 0.14);
+  --bronze:      #876c55;
+  --bronze-soft: rgb(216 194 180 / 0.14);
+
+  /* ── Pale Chart Series (10 Desaturated Pastel Hues) ─────────────────────── */
+  --series-1:  #a8787e;
+  --series-2:  #a88660;
+  --series-3:  #72855c;
+  --series-4:  #628b78;
+  --series-5:  #628b89;
+  --series-6:  #66869a;
+  --series-7:  #727d9a;
+  --series-8:  #817b99;
+  --series-9:  #987c9b;
+  --series-10: #a8787e;
+
+  /* ── Expanded 10-Hue Pale Selector Palette (Library & High Score Hall) ─── */
+  /* 1: Bleached lavender */
+  --hue-1:      #716a88;
+  --hue-1-fill: rgb(205 198 223 / 0.14);
+  --hue-1-edge: rgb(113 106 136 / 0.36);
+  --hue-1-glow: rgb(205 198 223 / 0.17);
+
+  /* 2: Frosted periwinkle */
+  --hue-2:      #626f8d;
+  --hue-2-fill: rgb(198 205 227 / 0.14);
+  --hue-2-edge: rgb(98 111 141 / 0.36);
+  --hue-2-glow: rgb(198 205 227 / 0.17);
+
+  /* 3: Powder sky */
+  --hue-3:      #527487;
+  --hue-3-fill: rgb(195 216 228 / 0.14);
+  --hue-3-edge: rgb(82 116 135 / 0.36);
+  --hue-3-glow: rgb(195 216 228 / 0.17);
+
+  /* 4: Bleached mint */
+  --hue-4:      #4d7664;
+  --hue-4-fill: rgb(195 223 210 / 0.14);
+  --hue-4-edge: rgb(77 118 100 / 0.36);
+  --hue-4-glow: rgb(195 223 210 / 0.17);
+
+  /* 5: Sage */
+  --hue-5:      #637650;
+  --hue-5-fill: rgb(204 217 196 / 0.14);
+  --hue-5-edge: rgb(99 118 80 / 0.36);
+  --hue-5-glow: rgb(204 217 196 / 0.17);
+
+  /* 6: Buttercream */
+  --hue-6:      #867443;
+  --hue-6-fill: rgb(226 217 189 / 0.14);
+  --hue-6-edge: rgb(134 116 67 / 0.36);
+  --hue-6-glow: rgb(226 217 189 / 0.17);
+
+  /* 7: Soft peach */
+  --hue-7:      #8a694c;
+  --hue-7-fill: rgb(227 203 183 / 0.14);
+  --hue-7-edge: rgb(138 105 76 / 0.36);
+  --hue-7-glow: rgb(227 203 183 / 0.17);
+
+  /* 8: Powder rose */
+  --hue-8:      #8d6270;
+  --hue-8-fill: rgb(223 194 202 / 0.14);
+  --hue-8-edge: rgb(141 98 112 / 0.36);
+  --hue-8-glow: rgb(223 194 202 / 0.17);
+
+  /* 9: Pale lilac */
+  --hue-9:      #806386;
+  --hue-9-fill: rgb(222 201 226 / 0.14);
+  --hue-9-edge: rgb(128 99 134 / 0.36);
+  --hue-9-glow: rgb(222 201 226 / 0.17);
+
+  /* 10: Pale teal */
+  --hue-10:      #4e7472;
+  --hue-10-fill: rgb(189 219 217 / 0.14);
+  --hue-10-edge: rgb(78 116 114 / 0.36);
+  --hue-10-glow: rgb(189 219 217 / 0.17);
+
+  --hue-fg:   var(--hue-2);
+  --hue-fill: var(--hue-2-fill);
+  --hue-edge: var(--hue-2-edge);
+  --hue-glow: var(--hue-2-glow);
+
+  /* ── Category Palette (Pale Desaturated Variants) ───────────────────────── */
+  --cat-crimson-bg-0:   rgb(226 194 207 / 0.14);
+  --cat-crimson-bg-1:   rgb(226 194 207 / 0.06);
+  --cat-crimson-bg-hov: rgb(226 194 207 / 0.11);
+  --cat-crimson-fg-0:   #805661;
+  --cat-crimson-fg-1:   #805661;
+
+  --cat-red-bg-0:       rgb(229 196 198 / 0.14);
+  --cat-red-bg-1:       rgb(229 196 198 / 0.06);
+  --cat-red-bg-hov:     rgb(229 196 198 / 0.11);
+  --cat-red-fg-0:       #885a5e;
+  --cat-red-fg-1:       #885a5e;
+
+  --cat-orange-bg-0:    rgb(226 207 189 / 0.14);
+  --cat-orange-bg-1:    rgb(226 207 189 / 0.06);
+  --cat-orange-bg-hov:  rgb(226 207 189 / 0.11);
+  --cat-orange-fg-0:    #896446;
+  --cat-orange-fg-1:    #896446;
+
+  --cat-yellow-bg-0:    rgb(226 218 187 / 0.13);
+  --cat-yellow-bg-1:    rgb(226 218 187 / 0.06);
+  --cat-yellow-bg-hov:  rgb(226 218 187 / 0.1);
+  --cat-yellow-fg-0:    #827242;
+  --cat-yellow-fg-1:    #827242;
+
+  --cat-green-bg-0:     rgb(195 223 210 / 0.13);
+  --cat-green-bg-1:     rgb(195 223 210 / 0.06);
+  --cat-green-bg-hov:   rgb(195 223 210 / 0.1);
+  --cat-green-fg-0:     #4d7664;
+  --cat-green-fg-1:     #4d7664;
+
+  --cat-teal-bg-0:      rgb(193 218 216 / 0.13);
+  --cat-teal-bg-1:      rgb(193 218 216 / 0.06);
+  --cat-teal-bg-hov:    rgb(193 218 216 / 0.1);
+  --cat-teal-fg-0:      #4e7472;
+  --cat-teal-fg-1:      #4e7472;
+
+  --cat-sky-bg-0:       rgb(195 216 228 / 0.14);
+  --cat-sky-bg-1:       rgb(195 216 228 / 0.06);
+  --cat-sky-bg-hov:     rgb(195 216 228 / 0.11);
+  --cat-sky-fg-0:       #527487;
+  --cat-sky-fg-1:       #527487;
+
+  --cat-violet-bg-0:    rgb(198 205 227 / 0.15);
+  --cat-violet-bg-1:    rgb(198 205 227 / 0.06);
+  --cat-violet-bg-hov:  rgb(198 205 227 / 0.12);
+  --cat-violet-fg-0:    #626f8d;
+  --cat-violet-fg-1:    #626f8d;
+
+  --cat-plum-bg-0:      rgb(222 201 226 / 0.14);
+  --cat-plum-bg-1:      rgb(222 201 226 / 0.06);
+  --cat-plum-bg-hov:    rgb(222 201 226 / 0.11);
+  --cat-plum-fg-0:      #806386;
+  --cat-plum-fg-1:      #806386;
+
+  --cat-gray-bg-0:      rgb(208 210 222 / 0.12);
+  --cat-gray-bg-1:      rgb(208 210 222 / 0.05);
+  --cat-gray-bg-hov:    rgb(208 210 222 / 0.09);
+  --cat-gray-fg-0:      #60665f;
+  --cat-gray-fg-1:      #60665f;
+
+  /* ── Compatibility Aliases (Preserves existing component/chart contracts) ── */
+  --background-l0: var(--bg);
+  --background-l1: var(--surface-1);
+  --background-l2: var(--surface-2);
+  --background-l3: var(--surface-3);
+  --background-l4: var(--surface-4);
+  --background-l5: var(--surface-5);
+  --border:        var(--border-strong);
+  --ring:          var(--accent);
+  --foreground-l0: var(--text-1);
+  --foreground-l1: var(--text-2);
+  --foreground-l2: var(--text-2);
+  --foreground-l3: var(--text-3);
+  --foreground-l4: var(--text-3);
+  --foreground-l5: var(--text-4);
+
+  --gray-a3: var(--border-subtle);
+  --jade-a3: var(--success-soft);
+
+  --background-accent:            var(--accent-soft);
+  --background-accent-hover:      var(--accent-soft-hover);
+  --foreground-accent:            var(--accent);
+  --background-destructive:       var(--error-soft);
+  --background-destructive-hover: var(--error-hover);
+  --foreground-destructive:       var(--error);
+  --background-success:           var(--success-soft);
+  --foreground-success:           var(--success);
+
+  --background-gold:      var(--gold-soft);
+  --foreground-gold-l0:   var(--gold);
+  --foreground-gold-l1:   color-mix(in oklab, var(--gold) 78%, transparent);
+  --background-silver:    var(--silver-soft);
+  --foreground-silver-l0: var(--silver);
+  --foreground-silver-l1: color-mix(in oklab, var(--silver) 78%, transparent);
+  --background-bronze:    var(--bronze-soft);
+  --foreground-bronze-l0: var(--bronze);
+  --foreground-bronze-l1: color-mix(in oklab, var(--bronze) 78%, transparent);
+  --background-self-l0:   var(--success-soft);
+  --background-self-l1:   var(--success-hover);
+  --foreground-self-l0:   var(--success);
+  --foreground-self-l1:   color-mix(in oklab, var(--success) 82%, transparent);
+  --background-nth:       var(--surface-3);
+  --foreground-nth-l0:    var(--text-1);
+  --foreground-nth-l1:    var(--text-3);
+
+  --foreground-first:   var(--series-1);
+  --foreground-second:  var(--series-2);
+  --foreground-third:   var(--series-3);
+  --foreground-fourth:  var(--series-4);
+  --foreground-fifth:   var(--series-5);
+  --foreground-sixth:   var(--series-6);
+  --foreground-seventh: var(--series-7);
+  --foreground-eighth:  var(--series-8);
+  --foreground-ninth:   var(--series-9);
+  --foreground-tenth:   var(--series-10);
+
+  --foreground-prose:             var(--text-2);
+  --foreground-prose-link:        var(--accent);
+  --foreground-prose-inline-code: var(--warning);
+
+  --background-red-l0:       var(--cat-red-bg-0);
+  --background-red-l1:       var(--cat-red-bg-1);
+  --background-red-l1-hover: var(--cat-red-bg-hov);
+  --foreground-red-l0:       var(--cat-red-fg-0);
+  --foreground-red-l1:       var(--cat-red-fg-1);
+
+  --background-orange-l0:       var(--cat-orange-bg-0);
+  --background-orange-l1:       var(--cat-orange-bg-1);
+  --background-orange-l1-hover: var(--cat-orange-bg-hov);
+  --foreground-orange-l0:       var(--cat-orange-fg-0);
+  --foreground-orange-l1:       var(--cat-orange-fg-1);
+
+  --background-yellow-l0:       var(--cat-yellow-bg-0);
+  --background-yellow-l1:       var(--cat-yellow-bg-1);
+  --background-yellow-l1-hover: var(--cat-yellow-bg-hov);
+  --foreground-yellow-l0:       var(--cat-yellow-fg-0);
+  --foreground-yellow-l1:       var(--cat-yellow-fg-1);
+
+  --background-green-l0:       var(--cat-green-bg-0);
+  --background-green-l1:       var(--cat-green-bg-1);
+  --background-green-l1-hover: var(--cat-green-bg-hov);
+  --foreground-green-l0:       var(--cat-green-fg-0);
+  --foreground-green-l1:       var(--cat-green-fg-1);
+
+  --background-teal-l0:       var(--cat-teal-bg-0);
+  --background-teal-l1:       var(--cat-teal-bg-1);
+  --background-teal-l1-hover: var(--cat-teal-bg-hov);
+  --foreground-teal-l0:       var(--cat-teal-fg-0);
+  --foreground-teal-l1:       var(--cat-teal-fg-1);
+
+  --background-sky-l0:       var(--cat-sky-bg-0);
+  --background-sky-l1:       var(--cat-sky-bg-1);
+  --background-sky-l1-hover: var(--cat-sky-bg-hov);
+  --foreground-sky-l0:       var(--cat-sky-fg-0);
+  --foreground-sky-l1:       var(--cat-sky-fg-1);
+
+  --background-violet-l0:       var(--cat-violet-bg-0);
+  --background-violet-l1:       var(--cat-violet-bg-1);
+  --background-violet-l1-hover: var(--cat-violet-bg-hov);
+  --foreground-violet-l0:       var(--cat-violet-fg-0);
+  --foreground-violet-l1:       var(--cat-violet-fg-1);
+
+  --background-plum-l0:       var(--cat-plum-bg-0);
+  --background-plum-l1:       var(--cat-plum-bg-1);
+  --background-plum-l1-hover: var(--cat-plum-bg-hov);
+  --foreground-plum-l0:       var(--cat-plum-fg-0);
+  --foreground-plum-l1:       var(--cat-plum-fg-1);
+
+  --background-crimson-l0:       var(--cat-crimson-bg-0);
+  --background-crimson-l1:       var(--cat-crimson-bg-1);
+  --background-crimson-l1-hover: var(--cat-crimson-bg-hov);
+  --foreground-crimson-l0:       var(--cat-crimson-fg-0);
+  --foreground-crimson-l1:       var(--cat-crimson-fg-1);
+
+  --background-gray-l0:       var(--cat-gray-bg-0);
+  --background-gray-l1:       var(--cat-gray-bg-1);
+  --background-gray-l1-hover: var(--cat-gray-bg-hov);
+  --foreground-gray-l0:       var(--cat-gray-fg-0);
+  --foreground-gray-l1:       var(--cat-gray-fg-1);
+
+  --category-background-l0:       var(--background-gray-l0);
+  --category-background-l1:       var(--background-gray-l1);
+  --category-background-l1-hover: var(--background-gray-l1-hover);
+  --category-foreground-l0:       var(--foreground-gray-l0);
+  --category-foreground-l1:       var(--foreground-gray-l1);
+
+  /* ── Native Browser UI Theming ──────────────────────────────────────────── */
+  accent-color: var(--accent);
+  scrollbar-color: var(--surface-4) var(--surface-inset);
+  scrollbar-width: thin;
+}
+
+[data-category-color='crimson'] {
+  --category-background-l0:       var(--background-crimson-l0);
+  --category-background-l1:       var(--background-crimson-l1);
+  --category-background-l1-hover: var(--background-crimson-l1-hover);
+  --category-foreground-l0:       var(--foreground-crimson-l0);
+  --category-foreground-l1:       var(--foreground-crimson-l1);
+}
+
+[data-category-color='red'] {
+  --category-background-l0:       var(--background-red-l0);
+  --category-background-l1:       var(--background-red-l1);
+  --category-background-l1-hover: var(--background-red-l1-hover);
+  --category-foreground-l0:       var(--foreground-red-l0);
+  --category-foreground-l1:       var(--foreground-red-l1);
+}
+
+[data-category-color='orange'] {
+  --category-background-l0:       var(--background-orange-l0);
+  --category-background-l1:       var(--background-orange-l1);
+  --category-background-l1-hover: var(--background-orange-l1-hover);
+  --category-foreground-l0:       var(--foreground-orange-l0);
+  --category-foreground-l1:       var(--foreground-orange-l1);
+}
+
+[data-category-color='yellow'] {
+  --category-background-l0:       var(--background-yellow-l0);
+  --category-background-l1:       var(--background-yellow-l1);
+  --category-background-l1-hover: var(--background-yellow-l1-hover);
+  --category-foreground-l0:       var(--foreground-yellow-l0);
+  --category-foreground-l1:       var(--foreground-yellow-l1);
+}
+
+[data-category-color='green'] {
+  --category-background-l0:       var(--background-green-l0);
+  --category-background-l1:       var(--background-green-l1);
+  --category-background-l1-hover: var(--background-green-l1-hover);
+  --category-foreground-l0:       var(--foreground-green-l0);
+  --category-foreground-l1:       var(--foreground-green-l1);
+}
+
+[data-category-color='teal'] {
+  --category-background-l0:       var(--background-teal-l0);
+  --category-background-l1:       var(--background-teal-l1);
+  --category-background-l1-hover: var(--background-teal-l1-hover);
+  --category-foreground-l0:       var(--foreground-teal-l0);
+  --category-foreground-l1:       var(--foreground-teal-l1);
+}
+
+[data-category-color='sky'] {
+  --category-background-l0:       var(--background-sky-l0);
+  --category-background-l1:       var(--background-sky-l1);
+  --category-background-l1-hover: var(--background-sky-l1-hover);
+  --category-foreground-l0:       var(--foreground-sky-l0);
+  --category-foreground-l1:       var(--foreground-sky-l1);
+}
+
+[data-category-color='violet'] {
+  --category-background-l0:       var(--background-violet-l0);
+  --category-background-l1:       var(--background-violet-l1);
+  --category-background-l1-hover: var(--background-violet-l1-hover);
+  --category-foreground-l0:       var(--foreground-violet-l0);
+  --category-foreground-l1:       var(--foreground-violet-fg-1);
+}
+
+[data-category-color='plum'] {
+  --category-background-l0:       var(--background-plum-l0);
+  --category-background-l1:       var(--background-plum-l1);
+  --category-background-l1-hover: var(--background-plum-l1-hover);
+  --category-foreground-l0:       var(--foreground-plum-l0);
+  --category-foreground-l1:       var(--foreground-plum-l1);
+}
+
+[data-category-color='gray'] {
+  --category-background-l0:       var(--background-gray-l0);
+  --category-background-l1:       var(--background-gray-l1);
+  --category-background-l1-hover: var(--background-gray-l1-hover);
+  --category-foreground-l0:       var(--foreground-gray-l0);
+  --category-foreground-l1:       var(--foreground-gray-l1);
+}
+
+[data-hue='1']  { --hue-fg: var(--hue-1);  --hue-fill: var(--hue-1-fill);  --hue-edge: var(--hue-1-edge);  --hue-glow: var(--hue-1-glow); }
+[data-hue='2']  { --hue-fg: var(--hue-2);  --hue-fill: var(--hue-2-fill);  --hue-edge: var(--hue-2-edge);  --hue-glow: var(--hue-2-glow); }
+[data-hue='3']  { --hue-fg: var(--hue-3);  --hue-fill: var(--hue-3-fill);  --hue-edge: var(--hue-3-edge);  --hue-glow: var(--hue-3-glow); }
+[data-hue='4']  { --hue-fg: var(--hue-4);  --hue-fill: var(--hue-4-fill);  --hue-edge: var(--hue-4-edge);  --hue-glow: var(--hue-4-glow); }
+[data-hue='5']  { --hue-fg: var(--hue-5);  --hue-fill: var(--hue-5-fill);  --hue-edge: var(--hue-5-edge);  --hue-glow: var(--hue-5-glow); }
+[data-hue='6']  { --hue-fg: var(--hue-6);  --hue-fill: var(--hue-6-fill);  --hue-edge: var(--hue-6-edge);  --hue-glow: var(--hue-6-glow); }
+[data-hue='7']  { --hue-fg: var(--hue-7);  --hue-fill: var(--hue-7-fill);  --hue-edge: var(--hue-7-edge);  --hue-glow: var(--hue-7-glow); }
+[data-hue='8']  { --hue-fg: var(--hue-8);  --hue-fill: var(--hue-8-fill);  --hue-edge: var(--hue-8-edge);  --hue-glow: var(--hue-8-glow); }
+[data-hue='9']  { --hue-fg: var(--hue-9);  --hue-fill: var(--hue-9-fill);  --hue-edge: var(--hue-9-edge);  --hue-glow: var(--hue-9-glow); }
+[data-hue='10'] { --hue-fg: var(--hue-10); --hue-fill: var(--hue-10-fill); --hue-edge: var(--hue-10-edge); --hue-glow: var(--hue-10-glow); }
+
+[data-series-role='self']   { color: var(--foreground-self-l0); }
+[data-series-role='gold']   { color: var(--foreground-gold-l0); }
+[data-series-role='silver'] { color: var(--foreground-silver-l0); }
+[data-series-role='bronze'] { color: var(--foreground-bronze-l0); }
+[data-series-role='r1']     { color: var(--foreground-first); }
+[data-series-role='r2']     { color: var(--foreground-second); }
+[data-series-role='r3']     { color: var(--foreground-third); }
+[data-series-role='r4']     { color: var(--foreground-fourth); }
+[data-series-role='r5']     { color: var(--foreground-fifth); }
+[data-series-role='r6']     { color: var(--foreground-sixth); }
+[data-series-role='r7']     { color: var(--foreground-seventh); }
+[data-series-role='r8']     { color: var(--foreground-eighth); }
+[data-series-role='r9']     { color: var(--foreground-ninth); }
+[data-series-role='r10']    { color: var(--foreground-tenth); }
+
+*,
+::before,
+::after,
+::backdrop,
+::file-selector-button {
+  border-color: var(--border-subtle);
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--arcade-lavender) 28%, transparent);
+  color: var(--text-1);
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+textarea:-webkit-autofill,
+select:-webkit-autofill {
+  -webkit-text-fill-color: var(--text-1);
+  caret-color: var(--text-1);
+  box-shadow:
+    inset 0 0 0 1000px var(--surface-inset),
+    var(--bevel-inset);
+  transition: background-color 9999s ease-out 0s;
+}
+
+@supports not (scrollbar-color: auto) {
+  * {
+    scrollbar-width: auto;
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: var(--surface-inset);
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background: var(--surface-4);
+    border-radius: 9999px;
+    border: 2px solid var(--surface-inset);
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--surface-5);
+  }
+}
+
+@media (forced-colors: active) {
+  :focus-visible {
+    outline: 2px solid Highlight;
+    outline-offset: 2px;
+  }
+}
+
+body {
+  background-color: var(--bg);
+  color: var(--text-1);
+}
+
+html[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: #171a18;
+  --surface-inset: #222723;
+  --surface-1: #292e2a;
+  --surface-2: #303631;
+  --surface-3: #393f39;
+  --surface-4: #484f48;
+  --surface-5: #59615a;
+
+  --arcade-cyan: #a8d0cb;
+  --arcade-pink: #d4aab7;
+  --arcade-lime: #c0cf9f;
+  --arcade-amber: #d9c18b;
+  --arcade-lavender: #c2bdd6;
+  --cabinet-edge: rgb(225 230 219 / .24);
+  --cabinet-case: #3a413b;
+  --cabinet-dark: #292f2b;
+  --screen-deep: #202823;
+  --screen-glow: rgb(168 208 203 / .1);
+  --fog: rgb(255 255 255 / .12);
+  --vignette: rgb(8 11 9 / .28);
+  --god-ray: rgb(245 248 240 / .035);
+
+  --border-subtle: rgb(221 228 217 / .13);
+  --border-strong: rgb(221 228 217 / .24);
+  --border-dark: rgb(7 10 8 / .38);
+  --highlight: rgb(255 255 255 / .075);
+  --highlight-strong: rgb(255 255 255 / .13);
+
+  --text-1: #eff0e9;
+  --text-2: #d0d6ce;
+  --text-3: #aab3aa;
+  --text-4: #89958b;
+
+  --accent: var(--arcade-cyan);
+  --accent-hover: #c5e1dd;
+  --accent-ink: #202723;
+  --accent-soft: rgb(168 208 203 / .15);
+  --accent-soft-hover: rgb(168 208 203 / .24);
+  --accent-glow: rgb(168 208 203 / .18);
+
+  --success: var(--arcade-lime);
+  --success-soft: rgb(192 207 159 / .15);
+  --success-hover: rgb(192 207 159 / .24);
+  --success-glow: rgb(192 207 159 / .18);
+  --warning: var(--arcade-amber);
+  --warning-soft: rgb(217 193 139 / .16);
+  --warning-glow: rgb(217 193 139 / .18);
+  --error: var(--arcade-pink);
+  --error-soft: rgb(212 170 183 / .16);
+  --error-hover: rgb(212 170 183 / .24);
+  --error-glow: rgb(212 170 183 / .18);
+  --info: var(--arcade-cyan);
+  --info-soft: var(--accent-soft);
+  --info-glow: var(--accent-glow);
+
+  --gold: #e0c889;
+  --gold-soft: rgb(224 200 137 / .15);
+  --silver: #cbd2ca;
+  --silver-soft: rgb(203 210 202 / .14);
+  --bronze: #d6b59a;
+  --bronze-soft: rgb(214 181 154 / .15);
+
+  --series-1: #d4aab7;
+  --series-2: #d5bd98;
+  --series-3: #c0cf9f;
+  --series-4: #a9cbb4;
+  --series-5: #a8d0cb;
+  --series-6: #a8c5d3;
+  --series-7: #b1bdd6;
+  --series-8: #c2bdd6;
+  --series-9: #d0b4d1;
+  --series-10: #d4aab7;
+
+  --hue-1: #c2bdd6;
+  --hue-1-fill: rgb(194 189 214 / .17);
+  --hue-1-edge: rgb(194 189 214 / .48);
+  --hue-1-glow: rgb(194 189 214 / .18);
+  --hue-2: #b1bdd6;
+  --hue-2-fill: rgb(177 189 214 / .17);
+  --hue-2-edge: rgb(177 189 214 / .48);
+  --hue-2-glow: rgb(177 189 214 / .18);
+  --hue-3: #a8c5d3;
+  --hue-3-fill: rgb(168 197 211 / .17);
+  --hue-3-edge: rgb(168 197 211 / .48);
+  --hue-3-glow: rgb(168 197 211 / .18);
+  --hue-4: #a9cbb4;
+  --hue-4-fill: rgb(169 203 180 / .17);
+  --hue-4-edge: rgb(169 203 180 / .48);
+  --hue-4-glow: rgb(169 203 180 / .18);
+  --hue-5: #bdcbac;
+  --hue-5-fill: rgb(189 203 172 / .17);
+  --hue-5-edge: rgb(189 203 172 / .48);
+  --hue-5-glow: rgb(189 203 172 / .18);
+  --hue-6: #d9cb9e;
+  --hue-6-fill: rgb(217 203 158 / .17);
+  --hue-6-edge: rgb(217 203 158 / .48);
+  --hue-6-glow: rgb(217 203 158 / .18);
+  --hue-7: #d8b99f;
+  --hue-7-fill: rgb(216 185 159 / .17);
+  --hue-7-edge: rgb(216 185 159 / .48);
+  --hue-7-glow: rgb(216 185 159 / .18);
+  --hue-8: #d4aab7;
+  --hue-8-fill: rgb(212 170 183 / .17);
+  --hue-8-edge: rgb(212 170 183 / .48);
+  --hue-8-glow: rgb(212 170 183 / .18);
+  --hue-9: #d0b4d1;
+  --hue-9-fill: rgb(208 180 209 / .17);
+  --hue-9-edge: rgb(208 180 209 / .48);
+  --hue-9-glow: rgb(208 180 209 / .18);
+  --hue-10: #a8d0cb;
+  --hue-10-fill: rgb(168 208 203 / .17);
+  --hue-10-edge: rgb(168 208 203 / .48);
+  --hue-10-glow: rgb(168 208 203 / .18);
+
+  --cat-crimson-fg-0: #e6c6ce;
+  --cat-crimson-fg-1: #d4aab7;
+  --cat-red-fg-0: #e6c4c4;
+  --cat-red-fg-1: #d6acad;
+  --cat-orange-fg-0: #ead0b8;
+  --cat-orange-fg-1: #d8b99f;
+  --cat-yellow-fg-0: #e9dfbd;
+  --cat-yellow-fg-1: #d9cb9e;
+  --cat-green-fg-0: #d2e1d5;
+  --cat-green-fg-1: #a9cbb4;
+  --cat-teal-fg-0: #cde0dc;
+  --cat-teal-fg-1: #a8d0cb;
+  --cat-sky-fg-0: #cfdfeb;
+  --cat-sky-fg-1: #a8c5d3;
+  --cat-violet-fg-0: #d8dced;
+  --cat-violet-fg-1: #b1bdd6;
+  --cat-plum-fg-0: #e1d3e4;
+  --cat-plum-fg-1: #d0b4d1;
+  --cat-gray-fg-0: #d3d7cf;
+  --cat-gray-fg-1: #afb7ac;
+}

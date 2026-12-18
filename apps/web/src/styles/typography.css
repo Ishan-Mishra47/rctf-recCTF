@@ -1,0 +1,64 @@
+:root {
+  --step--2: clamp(0.75rem, 0.73rem + 0.08vw, 0.79rem);
+  --step--1: clamp(0.84rem, 0.82rem + 0.1vw, 0.9rem);
+  --step-0:  clamp(0.95rem, 0.92rem + 0.15vw, 1.05rem);
+  --step-1:  clamp(1.125rem, 1.05rem + 0.35vw, 1.32rem);
+  --step-2:  clamp(1.32rem, 1.18rem + 0.62vw, 1.68rem);
+  --step-3:  clamp(1.65rem, 1.38rem + 1.1vw, 2.3rem);
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+
+  --leading-offset: 0.65rem;
+  --measure: 42rem;
+}
+
+body {
+  font-family: var(--font-sans);
+  font-size: var(--step-0);
+  line-height: 1.55;
+  text-wrap: pretty;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+:where(h1, h2, h3, h4, h5, h6) {
+  font-family: var(--font-display);
+  font-weight: var(--font-weight-semibold);
+  letter-spacing: -0.02em;
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+code,
+kbd,
+samp,
+pre {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.ui-chrome-label {
+  font-family: var(--font-display);
+  font-size: 0.6875rem;
+  font-weight: var(--font-weight-medium);
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-3);
+}
+
+a {
+  text-decoration: underline;
+  text-decoration-color: color-mix(in oklab, var(--underline, transparent) 75%, transparent);
+  text-decoration-thickness: max(1px, 0.0625em);
+  text-decoration-skip-ink: none;
+  text-underline-position: under;
+  text-underline-offset: -0.06em;
+  transition: color var(--motion-fast) var(--ease-spring), text-decoration-color var(--motion-fast) var(--ease-spring);
+
+  &:hover {
+    text-decoration-color: var(--underline, currentColor);
+  }
+}

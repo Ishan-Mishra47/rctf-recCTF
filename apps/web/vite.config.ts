@@ -1,0 +1,30 @@
+import { sveltekit } from '@sveltejs/kit/vite'
+import { defineConfig } from 'vite'
+
+const DEV_API_URL = 'http://127.0.0.1:3000'
+// const DEV_API_URL = 'https://demo.rctf.osec.io'
+
+export default defineConfig({
+  plugins: [sveltekit()],
+  server: {
+    port: 8080,
+    strictPort: true,
+    allowedHosts: [
+      '.ngrok-free.app'
+    ],
+    proxy: {
+      '/api': {
+        target: DEV_API_URL,
+        changeOrigin: true,
+      },
+      '/uploads': {
+        target: DEV_API_URL,
+        changeOrigin: true,
+      },
+    },
+  },
+  preview: {
+    port: 8080,
+    strictPort: true,
+  },
+})

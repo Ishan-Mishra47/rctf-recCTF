@@ -1,0 +1,22 @@
+[data-reveal] {
+  animation: reveal-fade-in var(--motion-med, 240ms) var(--ease-spring, ease);
+}
+
+@keyframes reveal-fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.992);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-reveal] {
+    animation: reveal-fade-reduced 160ms ease;
+  }
+
+  @keyframes reveal-fade-reduced {
+    from {
+      opacity: 0;
+    }
+  }
+}
